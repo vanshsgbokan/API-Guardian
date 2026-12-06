@@ -1,0 +1,158 @@
+﻿.github-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 30px;
+    color: #fff;
+}
+
+.github-logo {
+    color: #caff45;
+}
+
+.github-label {
+    color: #caff45;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 22px;
+}
+
+.github-page h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 12px 0;
+}
+
+.github-description {
+    color: #999;
+    line-height: 1.6;
+}
+
+.github-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 28px;
+    background: #131313;
+    border: 1px solid #292929;
+    border-radius: 16px;
+    margin-top: 30px;
+}
+
+.github-form label {
+    display: block;
+    color: #bbb;
+    font-size: 14px;
+}
+
+.github-form input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    background: #090909;
+    color: white;
+    border: 1px solid #333;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+}
+
+.github-form input:focus {
+    border-color: #caff45;
+}
+
+.github-branches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.github-branches label {
+    margin-bottom: 12px;
+}
+
+.github-form button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #caff45;
+    color: #080808;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.github-form button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.github-form small {
+    color: #999;
+    line-height: 1.5;
+}
+
+.github-error {
+    background: #281515;
+    color: #ff8888;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.github-results {
+    margin-top: 30px;
+    background: #131313;
+    border: 1px solid #292929;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.github-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.github-stats div {
+    background: #090909;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.github-stats h2 {
+    color: #caff45;
+}
+
+.github-change {
+    border-bottom: 1px solid #333;
+    padding: 18px 0;
+    overflow-wrap: anywhere;
+}
+
+.github-change strong {
+    color: #ff8888;
+}
+
+.github-spinner {
+    animation: github-spin 1s linear infinite;
+}
+
+@keyframes github-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media(max-width: 600px) {
+    .github-branches,
+    .github-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .github-page {
+        padding: 25px 15px;
+    }
+}
