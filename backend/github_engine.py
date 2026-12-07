@@ -1,4 +1,4 @@
-﻿import re
+import re
 import json
 import httpx
 import yaml
@@ -86,6 +86,11 @@ async def fetch_specification(owner, repo, branch, file_path):
         "Accept": "application/vnd.github.raw+json",
         "User-Agent": "API-Guardian"
     }
+
+    github_token = os.getenv("GITHUB_TOKEN", "").strip()
+
+    if github_token:
+        headers["Authorization"] = f"Bearer {github_token}"
 
     try:
         async with httpx.AsyncClient(
